@@ -1,0 +1,26 @@
+{
+  "tp": {
+    "name": "slater_2020-09-09_r0c1",
+    "date": "2020-09-09",
+    "fire": "Slater",
+    "source": "https://zenodo.org/records/22713948/files/California_S2_Active_Fire_Dataset_v1.0.zip"
+  },
+  "tn": {
+    "name": "caldwell_2020-07-23_r0c0",
+    "date": "2020-07-23",
+    "fire": "CALDWELL",
+    "source": "https://zenodo.org/records/22713948/files/California_S2_Active_Fire_Dataset_v1.0.zip"
+  },
+  "fp": {
+    "name": "windy_2021-09-28_r1c2",
+    "date": "2021-09-28",
+    "fire": "Windy",
+    "source": "https://zenodo.org/records/22713948/files/California_S2_Active_Fire_Dataset_v1.0.zip"
+  },
+  "fn": {
+    "name": "windy_2021-09-25_r1c0",
+    "date": "2021-09-25",
+    "fire": "Windy",
+    "source": "https://zenodo.org/records/22713948/files/California_S2_Active_Fire_Dataset_v1.0.zip"
+  }
+}

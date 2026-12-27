@@ -1,0 +1,12 @@
+{
+  "AnnualCrop": "demo/AnnualCrop_1361.jpg",
+  "Forest": "demo/Forest_2857.jpg",
+  "HerbaceousVegetation": "demo/HerbaceousVegetation_1452.jpg",
+  "Highway": "demo/Highway_1153.jpg",
+  "Industrial": "demo/Industrial_1029.jpg",
+  "Pasture": "demo/Pasture_1456.jpg",
+  "PermanentCrop": "demo/PermanentCrop_1619.jpg",
+  "Residential": "demo/Residential_1624.jpg",
+  "River": "demo/River_1818.jpg",
+  "SeaLake": "demo/SeaLake_1921.jpg"
+}

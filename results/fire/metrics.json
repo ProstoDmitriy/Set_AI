@@ -1,0 +1,110 @@
+{
+  "source": "https://zenodo.org/records/22713948/files/California_S2_Active_Fire_Dataset_v1.0.zip",
+  "method": "sateco-swir-candidate-v1",
+  "archive_sha256": "b12364f4172e13e0827a33a8fb485a2be78c0a76084b419a3933032514ac4868",
+  "unit": "512x512 chip",
+  "reviewed": 233,
+  "unknown": 0,
+  "default_min_pixels": 2,
+  "overall": {
+    "n": 233,
+    "tn": 155,
+    "fp": 23,
+    "fn": 9,
+    "tp": 46,
+    "accuracy": 0.8626609442060086,
+    "precision": 0.6666666666666666,
+    "recall": 0.8363636363636363,
+    "f1": 0.7419354838709677,
+    "false_positive_rate": 0.12921348314606743
+  },
+  "by_fire": {
+    "CALDWELL": {
+      "n": 76,
+      "tn": 59,
+      "fp": 11,
+      "fn": 0,
+      "tp": 6,
+      "accuracy": 0.8552631578947368,
+      "precision": 0.35294117647058826,
+      "recall": 1.0,
+      "f1": 0.5217391304347826,
+      "false_positive_rate": 0.15714285714285714
+    },
+    "Hopkins": {
+      "n": 22,
+      "tn": 10,
+      "fp": 2,
+      "fn": 1,
+      "tp": 9,
+      "accuracy": 0.8636363636363636,
+      "precision": 0.8181818181818182,
+      "recall": 0.9,
+      "f1": 0.8571428571428571,
+      "false_positive_rate": 0.16666666666666666
+    },
+    "Slater": {
+      "n": 58,
+      "tn": 28,
+      "fp": 6,
+      "fn": 4,
+      "tp": 20,
+      "accuracy": 0.8275862068965517,
+      "precision": 0.7692307692307693,
+      "recall": 0.8333333333333334,
+      "f1": 0.8,
+      "false_positive_rate": 0.17647058823529413
+    },
+    "Windy": {
+      "n": 77,
+      "tn": 58,
+      "fp": 4,
+      "fn": 4,
+      "tp": 11,
+      "accuracy": 0.8961038961038961,
+      "precision": 0.7333333333333333,
+      "recall": 0.7333333333333333,
+      "f1": 0.7333333333333333,
+      "false_positive_rate": 0.06451612903225806
+    }
+  },
+  "thresholds": {
+    "2": {
+      "n": 233,
+      "tn": 155,
+      "fp": 23,
+      "fn": 9,
+      "tp": 46,
+      "accuracy": 0.8626609442060086,
+      "precision": 0.6666666666666666,
+      "recall": 0.8363636363636363,
+      "f1": 0.7419354838709677,
+      "false_positive_rate": 0.12921348314606743
+    },
+    "10": {
+      "n": 233,
+      "tn": 169,
+      "fp": 9,
+      "fn": 19,
+      "tp": 36,
+      "accuracy": 0.8798283261802575,
+      "precision": 0.8,
+      "recall": 0.6545454545454545,
+      "f1": 0.72,
+      "false_positive_rate": 0.05056179775280899
+    },
+    "50": {
+      "n": 233,
+      "tn": 175,
+      "fp": 3,
+      "fn": 25,
+      "tp": 30,
+      "accuracy": 0.8798283261802575,
+      "precision": 0.9090909090909091,
+      "recall": 0.5454545454545454,
+      "f1": 0.6818181818181818,
+      "false_positive_rate": 0.016853932584269662
+    }
+  },
+  "unique_composites": 233
+}

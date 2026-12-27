@@ -1,0 +1,8 @@
+{
+  "source_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "model_sha256": "20fcf9d87eb56ebed6441a3dfb249d936aeda52b02f8d1cda824f6e4a4754cc8",
+  "equal_frozen_tensors": 75,
+  "missing_counters": 15,
+  "layer4_changed": true,
+  "outputs": 10
+}

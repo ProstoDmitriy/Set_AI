@@ -1,0 +1,20 @@
+{
+  "model_sha256": "20fcf9d87eb56ebed6441a3dfb249d936aeda52b02f8d1cda824f6e4a4754cc8",
+  "rmse_limit": 2.0,
+  "excluded": {
+    "SeaLake": 316,
+    "Forest": 2
+  },
+  "metrics": {
+    "accuracy": 0.8842975206611571,
+    "correct": 4494,
+    "incorrect": 588,
+    "samples": 5082,
+    "precision_macro": 0.8545518237808076,
+    "recall_macro": 0.857905808229581,
+    "f1_macro": 0.8523101157921162,
+    "precision_weighted": 0.8938892662891087,
+    "recall_weighted": 0.8842975206611571,
+    "f1_weighted": 0.8864408476918564
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "model": {
+    "architecture": "ResNet-18",
+    "classes": [
+      "AnnualCrop",
+      "Forest",
+      "HerbaceousVegetation",
+      "Highway",
+      "Industrial",
+      "Pasture",
+      "PermanentCrop",
+      "Residential",
+      "River",
+      "SeaLake"
+    ],
+    "input_size": 64,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "id": "sateco-resnet18-eurosat-spatial",
+    "seed": 42,
+    "epochs": 6,
+    "selected_epoch": 1,
+    "selection_metric": "validation macro F1",
+    "val_f1_macro": 0.8962426502463405,
+    "split_revision": "68508cef507a0dca26a913adda91d5fc60b28d89",
+    "split_sha256": {
+      "train": "2db7d455afb8dcbca898ea19a00f1f90c091734efdbba89e22aaf24056da243f",
+      "val": "6c758477604b7057a0fd990d7f6327b63b99a6725aac11a6a9d0174a7fdd8f0b",
+      "test": "de22dec83d350cac3b3e4ca8e285cb6733c81ab94bf5bcf9213a567993402452"
+    },
+    "archive_sha256": "b4f5b234ecb7d7ff9c6cddb046543b4717c53fd6e9815be6c0e80cc614f51b90",
+    "source_weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "training_device": "cpu",
+    "torch": "2.7.1+cpu",
+    "sha256": "20fcf9d87eb56ebed6441a3dfb249d936aeda52b02f8d1cda824f6e4a4754cc8"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2840877472324136,
+      "val_f1_macro": 0.8962426502463405
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.061988521580710824,
+      "val_f1_macro": 0.8874302057705048
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.024949673496324706,
+      "val_f1_macro": 0.8886940231829579
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.017384403627595784,
+      "val_f1_macro": 0.8735622792068838
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.023781745323428402,
+      "val_f1_macro": 0.8838761300803792
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.02444204660937374,
+      "val_f1_macro": 0.8747334719909918
+    }
+  ],
+  "split_counts": {
+    "train": {
+      "PermanentCrop": 1716,
+      "Industrial": 1659,
+      "Highway": 1698,
+      "HerbaceousVegetation": 1854,
+      "Forest": 1309,
+      "AnnualCrop": 1788,
+      "Pasture": 1767,
+      "Residential": 1927,
+      "SeaLake": 975,
+      "River": 1507
+    },
+    "val": {
+      "PermanentCrop": 477,
+      "Industrial": 488,
+      "Highway": 462,
+      "HerbaceousVegetation": 330,
+      "Forest": 614,
+      "AnnualCrop": 394,
+      "Pasture": 118,
+      "Residential": 566,
+      "SeaLake": 1289,
+      "River": 662
+    },
+    "test": {
+      "PermanentCrop": 307,
+      "Industrial": 353,
+      "Highway": 340,
+      "HerbaceousVegetation": 816,
+      "Forest": 1077,
+      "AnnualCrop": 818,
+      "Pasture": 115,
+      "Residential": 507,
+      "SeaLake": 736,
+      "River": 331
+    }
+  },
+  "cross_split_identical_names": 0,
+  "cross_split_identical_rgb_arrays": 0
+}
